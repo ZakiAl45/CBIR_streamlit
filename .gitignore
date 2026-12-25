@@ -1,0 +1,9 @@
+models/
+*.keras
+*.h5
+*.zip
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.streamlit/secrets.toml

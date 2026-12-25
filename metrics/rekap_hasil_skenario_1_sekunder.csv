@@ -1,0 +1,4 @@
+﻿Skenario,Model,Precision@1 (%),Precision@5 (%),Precision@10 (%),Recall@1 (%),Recall@5 (%),Recall@10 (%),mAP (%),Accuracy (%),Precision (%),Recall (%),F1-Score (%)
+Skenario 1 (Original - 12 Kelas),Model 1 (CNN Sederhana),81.31,77.04,74.17,0.6,2.85,5.48,49.54,80.83,81.76,81.37,81.23
+Skenario 1 (Original - 12 Kelas),Model 2 (Dropout),83.5,76.55,73.64,0.62,2.83,5.43,50.31,79.13,79.8,79.7,79.47
+Skenario 1 (Original - 12 Kelas),Model 3 (BatchNorm),31.31,28.64,27.18,0.22,1.03,1.95,15.1,12.62,4.19,10.93,4.8

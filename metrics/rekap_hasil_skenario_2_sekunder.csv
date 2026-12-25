@@ -1,0 +1,4 @@
+﻿Skenario,Model,Precision@1 (%),Precision@5 (%),Precision@10 (%),Recall@1 (%),Recall@5 (%),Recall@10 (%),mAP (%),Accuracy (%),Precision (%),Recall (%),F1-Score (%)
+Skenario 2 (Augmentasi),Model 1 (CNN Sederhana),73.54,64.17,58.74,0.53,2.32,4.26,33.37,39.56,26.31,30.34,26.43
+Skenario 2 Sekunder (Augmentasi Dinamis),Model 2 (Dropout),58.01,46.55,41.48,0.42,1.65,2.94,28.51,34.47,21.72,27.84,22.23
+Skenario 2 Sekunder (Augmentasi Dinamis),Model 3 (BatchNorm),77.91,67.72,61.17,0.57,2.42,4.37,31.76,10.68,0.89,8.33,1.61

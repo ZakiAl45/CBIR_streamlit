@@ -1,0 +1,4 @@
+﻿Skenario,Model,Precision@1 (%),Precision@5 (%),Precision@10 (%),Recall@1 (%),Recall@5 (%),Recall@10 (%),mAP (%),Accuracy (%),Precision (%),Recall (%),F1-Score (%)
+Skenario 3 (CLAHE + Augmentasi),Model 1 (CNN Sederhana),63.35,55.24,51.02,0.46,2.03,3.74,29.46,36.17,20.5,33.17,24.04
+Skenario 3 (CLAHE + Augmentasi),Model 2 (Dropout),73.79,65.78,60.19,0.55,2.42,4.44,34.14,37.38,45.38,35.53,32.34
+Skenario 3 (CLAHE + Augmentasi),Model 3 (BatchNorm),74.51,64.03,59.39,0.55,2.33,4.27,30.83,12.62,1.05,8.33,1.87

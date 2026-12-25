@@ -1,0 +1,13 @@
+﻿id,label,orig_name,query_path,pred_label,pred_conf
+qry_00,Bali - Tiup - Suling,101_png.rf.6631915eb9840d21118fab2c28a10b4f.jpg,sample_queries/Bali - Tiup - Suling/qry_00.jpg,Bali - Tiup - Suling,35.62
+qry_01,Batak - Tiup - Suling,11_png.rf.1474643ddd182674a6f5bb43dcd26ef9.jpg,sample_queries/Batak - Tiup - Suling/qry_01.jpg,Batak - Tiup - Suling,56.32
+qry_02,Betawi - Gesek - Tehyan,101_png.rf.f45b9a6a0eb833796b410c30fbde313f.jpg,sample_queries/Betawi - Gesek - Tehyan/qry_02.jpg,Betawi - Gesek - Tehyan,99.98
+qry_03,Betawi - Tiup - Trombone,10_png.rf.bc9b9f1015dd11ffbcdc7c408d3a04c2.jpg,sample_queries/Betawi - Tiup - Trombone/qry_03.jpg,Betawi - Tiup - Trombone,87.02
+qry_04,Maluku - Tiup - Tahuri,24_png.rf.c34c71ed249e17f742c2e706ff43aac5.jpg,sample_queries/Maluku - Tiup - Tahuri/qry_04.jpg,Maluku - Tiup - Tahuri,67.76
+qry_05,Minangkabau - Tiup - Sarunai,15_png.rf.81258728add110621a99182a99f286f5.jpg,sample_queries/Minangkabau - Tiup - Sarunai/qry_05.jpg,Bali - Tiup - Suling,50.8
+qry_06,Papua - Tiup - Triton,25_png.rf.0eb48ebc056717487a7dcaa85c87c96b.jpg,sample_queries/Papua - Tiup - Triton/qry_06.jpg,Sunda - Tiup - Taleot,58.88
+qry_07,Sunda - Gesek - Rebab,109_png.rf.a1e534a1792690cb596d76af547550dc.jpg,sample_queries/Sunda - Gesek - Rebab/qry_07.jpg,Sunda - Gesek - Rebab,99.76
+qry_08,Sunda - Gesek - Tarawangsa,15_png.rf.795dea026265cd7003f600b2e6fec1ea.jpg,sample_queries/Sunda - Gesek - Tarawangsa/qry_08.jpg,Sunda - Gesek - Tarawangsa,98.35
+qry_09,Sunda - Tiup - Suling,102_png.rf.5b7f3b024fcfcdd7f5471859eea041e8.jpg,sample_queries/Sunda - Tiup - Suling/qry_09.jpg,Sunda - Tiup - Suling,93.39
+qry_10,Sunda - Tiup - Taleot,1-taleot_png.rf.b916ec6160d2083335014c38a2c22b6d.jpg,sample_queries/Sunda - Tiup - Taleot/qry_10.jpg,Sunda - Tiup - Taleot,92.32
+qry_11,Sunda - Tiup - Terompet,13Terompet_png.rf.2bc5406a8a6b76b3e98c9fa1885e321c.jpg,sample_queries/Sunda - Tiup - Terompet/qry_11.jpg,Sunda - Tiup - Terompet,97.86
