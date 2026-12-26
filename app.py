@@ -410,8 +410,16 @@ def load_cbir_model(model_url: str):
         load_target = local_dev_model
     else:
         if not model_path.exists():
-            is_gdrive = "drive.google.com" in model_url
-            gdown.download(url=model_url, output=str(model_path), quiet=False, fuzzy=is_gdrive)
+            if "drive.google.com" in model_url:
+                gdown.download(url=model_url, output=str(model_path), quiet=False)
+            else:
+                import requests
+                with requests.get(model_url, stream=True, timeout=300, allow_redirects=True) as r:
+                    r.raise_for_status()
+                    with open(model_path, "wb") as f:
+                        for chunk in r.iter_content(chunk_size=8 * 1024 * 1024):
+                            if chunk:
+                                f.write(chunk)
         if not model_path.exists() or model_path.stat().st_size < 1_000_000:
             raise RuntimeError(
                 "Gagal mengunduh file model `.keras`. Periksa kembali URL di `st.secrets['MODEL_URL']`."
